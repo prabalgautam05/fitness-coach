@@ -3,11 +3,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# ── Groq API ──────────────────────────────────────────────
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 
-# Best currently supported model on Groq (as of 2026)
-# 70B params | 128K context | fast inference | multilingual
 DEFAULT_MODEL = "llama-3.3-70b-versatile"
 
 AVAILABLE_MODELS = {
@@ -16,11 +13,9 @@ AVAILABLE_MODELS = {
     "gemma2-9b-it":            "Gemma 2 9B    (Google — Balanced)",
 }
 
-# ── Generation Settings ───────────────────────────────────
 DEFAULT_MAX_TOKENS = 1024
 DEFAULT_TEMPERATURE = 0.7   # 0.0 = deterministic, 1.0 = creative
 
-# ── Coaching Tone Options ─────────────────────────────────
 TONE_OPTIONS = {
     "Strict Coach 💪":       "strict",
     "Friendly Motivator 😊": "friendly",
