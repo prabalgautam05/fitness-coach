@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prabalgautam05-fitness-coach.streamlit.app"><strong>🚀 Live Demo →</strong></a>
+  <a href="https://fitness-coach-chatbot.streamlit.app/"><strong>🚀 Live Demo →</strong></a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/prabalgautam05/fitness-coach"><strong>📂 GitHub Repo →</strong></a>
 </p>
