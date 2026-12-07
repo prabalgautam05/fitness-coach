@@ -5,12 +5,12 @@ load_dotenv()
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 
-DEFAULT_MODEL = "llama-3.3-70b-versatile"
+DEFAULT_MODEL = "qwen/qwen3.8-27b"
 
 AVAILABLE_MODELS = {
-    "llama-3.3-70b-versatile": "Llama 3.3 70B (Best — Recommended)",
-    "llama-3.1-8b-instant":    "Llama 3.1 8B  (Fastest — Lightweight)",
-    "gemma2-9b-it":            "Gemma 2 9B    (Google — Balanced)",
+    "qwen/qwen3.8-27b": "qwen/qwen3.8-27b (Best — Recommended)",
+    "qwen/qwen3.8-27b":    "Llama 3.1 8B  (Fastest — Lightweight)",
+    "qwen/qwen3.8-27b":            "Gemma 2 9B    (Google — Balanced)",
 }
 
 DEFAULT_MAX_TOKENS = 1024
